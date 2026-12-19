@@ -1,0 +1,16 @@
+# Exported from Render on 2026-12-19T11:21:45Z
+version: "1"
+projects:
+- name: My project
+  environments:
+  - name: Production
+    services:
+    - type: web
+      name: quizpulse
+      runtime: rust
+      repo: https://github.com/dhanush-codezzz/quizpulse
+      plan: free
+      region: virginia
+      buildCommand: cargo build --release
+      startCommand: https://quizpulse-xxxx.onrender.com
+      autoDeployTrigger: commit
