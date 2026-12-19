@@ -1,0 +1,17 @@
+# Exported from Render on 2026-12-19T12:21:02Z
+version: "1"
+projects:
+- name: My project
+  environments:
+  - name: Production
+    services:
+    - type: web
+      name: quizpulse
+      runtime: docker
+      repo: https://github.com/dhanush-codezzz/quizpulse
+      plan: free
+      region: virginia
+      healthCheckPath: /api/health
+      dockerContext: .
+      dockerfilePath: ./Dockerfile
+      autoDeployTrigger: commit
